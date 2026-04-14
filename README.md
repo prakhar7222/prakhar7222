@@ -1,4 +1,3 @@
-# overview
 # Hi 👋, I'm Prakhar Yerojwar
 
 ### A passionate developer from around the world
