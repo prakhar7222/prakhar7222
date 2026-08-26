@@ -12,7 +12,7 @@
 
 - 💬 Ask me about **Linux Administration and Shell Scripting**
 
-- 📫 How to reach me **prakharyerojwar@gmail.com**
+- 📫 How to reach me **prakharyerojwar@outlook.com**
 
 - ⚡ Fun fact **I'd rather automate a 5-minute task for 5 hours than do it manually.**
 
